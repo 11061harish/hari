@@ -1,0 +1,5 @@
+#!/bin/bash
+#hi this is harish 
+name="harish"
+echo "hi $name"
+
